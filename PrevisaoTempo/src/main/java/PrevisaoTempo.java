@@ -15,7 +15,7 @@ import org.json.JSONObject;
 
 public class PrevisaoTempo {
 	
-	private static final String API_KEY = "c8a8669126425a511de55ba62fd8268c"; //Chave alunos
+	private static final String API_KEY = "**********"; //Chave alunos
     private static final String API_URL_CITY = "https://api.openweathermap.org/data/2.5/forecast?q=%s&units=metric&lang=pt_br&appid=%s";
     private static final String API_URL_COORD = "https://api.openweathermap.org/data/2.5/forecast?lat=%s&lon=%s&units=metric&lang=pt_br&appid=%s";
 
